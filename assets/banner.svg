@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#010805"/>
+      <stop offset="1" stop-color="#03180d"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="round"><rect width="1000" height="280" rx="14"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Courier New', monospace; }
+    .rain { font-size: 15px; fill: #00ff9c; opacity: .35; writing-mode: vertical-rl; text-orientation: upright; letter-spacing: 2px; animation: fall linear infinite; }
+    @keyframes fall { from { transform: translateY(-160px); } to { transform: translateY(300px); } }
+    .grid { stroke: #00ff9c; stroke-width: 1; opacity: .45; animation: pulse 3s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: .25; } 50% { opacity: .7; } }
+    .title { font-size: 58px; font-weight: bold; fill: #00ff9c; letter-spacing: 6px; }
+    .g1 { fill: #ff003c; animation: glitch 4s infinite; }
+    .g2 { fill: #00e5ff; animation: glitch 4s infinite reverse; }
+    @keyframes glitch {
+      0%,88%,100% { transform: translate(0,0); opacity: 0; }
+      90% { transform: translate(-5px,1px); opacity: .8; }
+      93% { transform: translate(5px,-1px); opacity: .8; }
+      96% { transform: translate(-2px,0); opacity: .6; }
+    }
+    .sub { font-size: 16px; fill: #7dffcf; letter-spacing: 4px; }
+    .term { font-size: 14px; fill: #00ff9c; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .scan { fill: #ffffff; opacity: .07; animation: scan 4s linear infinite; }
+    @keyframes scan { from { transform: translateY(-5px); } to { transform: translateY(285px); } }
+  </style>
+
+  <g clip-path="url(#round)">
+    <rect width="1000" height="280" fill="url(#bg)"/>
+
+    <!-- matrix rain -->
+    <text class="rain" x="40"  y="0" style="animation-duration:6s;animation-delay:-1s">1011001</text>
+    <text class="rain" x="130" y="0" style="animation-duration:8s;animation-delay:-4s">0100110</text>
+    <text class="rain" x="225" y="0" style="animation-duration:5s;animation-delay:-2s">1100101</text>
+    <text class="rain" x="330" y="0" style="animation-duration:7s;animation-delay:-5s">0011010</text>
+    <text class="rain" x="660" y="0" style="animation-duration:6.5s;animation-delay:-3s">1010011</text>
+    <text class="rain" x="760" y="0" style="animation-duration:9s;animation-delay:-6s">0110101</text>
+    <text class="rain" x="860" y="0" style="animation-duration:5.5s;animation-delay:-2s">1001110</text>
+    <text class="rain" x="950" y="0" style="animation-duration:7.5s;animation-delay:-1s">0101100</text>
+
+    <!-- 3D perspective grid floor -->
+    <g class="grid">
+      <path d="M500 150 L-500 280 M500 150 L-375 280 M500 150 L-250 280 M500 150 L-125 280 M500 150 L0 280 M500 150 L125 280 M500 150 L250 280 M500 150 L375 280 M500 150 L500 280 M500 150 L625 280 M500 150 L750 280 M500 150 L875 280 M500 150 L1000 280 M500 150 L1125 280 M500 150 L1250 280 M500 150 L1375 280 M500 150 L1500 280" fill="none"/>
+      <path d="M0 158 H1000 M0 170 H1000 M0 188 H1000 M0 214 H1000 M0 250 H1000" fill="none"/>
+    </g>
+
+    <!-- terminal line -->
+    <text class="term" x="28" y="36">root@kali:~# ./learn.sh --from zero --to advanced<tspan class="cursor">_</tspan></text>
+
+    <!-- glitch title -->
+    <text class="title g1" x="500" y="105" text-anchor="middle">BASH SCRIPTING</text>
+    <text class="title g2" x="500" y="105" text-anchor="middle">BASH SCRIPTING</text>
+    <text class="title" x="500" y="105" text-anchor="middle" filter="url(#glow)">BASH SCRIPTING</text>
+    <text class="sub" x="500" y="138" text-anchor="middle">ZERO TO ADVANCED // KALI LINUX // CYBERSECURITY</text>
+
+    <rect class="scan" width="1000" height="3"/>
+  </g>
+  <rect x="1" y="1" width="998" height="278" rx="13" fill="none" stroke="#00ff9c" stroke-opacity=".5"/>
+</svg>
