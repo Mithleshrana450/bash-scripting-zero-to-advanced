@@ -1,10 +1,10 @@
 # Progress Tracker
 
-**Current level:** Beginner (just started)
-**Next target:** Lesson 1 - Introduction to Bash Scripting
+**Current level:** Beginner
+**Next target:** Lesson 2 - Variables
 
 ## Completed Lessons
-- [ ] Lesson 1: Introduction to Bash Scripting (hello-world.sh)
+- [x] Lesson 1: Introduction to Bash Scripting (hello-world.sh)
 - [ ] Lesson 2: Variables
 - [ ] Lesson 3: User Input
 - [ ] Lesson 4: Comments
@@ -16,7 +16,7 @@
 - [ ] 05 Cybersecurity Scripts
 
 ## Practical Exercises
-- [ ] None completed yet
+- [x] Lesson 1: my-first-script.sh (name, course, username, date, current folder)
 
 ## Projects
 - [ ] Project 01
@@ -25,3 +25,7 @@
 
 ## Skills Acquired
 - [x] Git repository set up on GitHub
+- [x] Writing and running a Bash script (shebang, chmod +x, ./script.sh)
+- [x] echo and command substitution: $(whoami), $(date), $(pwd)
+- [x] Script headers with description and usage
+- [x] Checking scripts with ShellCheck
